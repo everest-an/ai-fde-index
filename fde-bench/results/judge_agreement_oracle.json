@@ -1,0 +1,63 @@
+{
+  "primary": "claude-opus-5-6",
+  "secondary": "gemini-4-argon",
+  "split": "oracle",
+  "models": {
+    "alibaba": {
+      "n": 20,
+      "accuracy_primary": 0.65,
+      "accuracy_secondary": 0.6,
+      "agreement": 0.65,
+      "cohen_kappa": 0.2553191489361702
+    },
+    "anthropic": {
+      "n": 20,
+      "accuracy_primary": 0.45,
+      "accuracy_secondary": 0.8,
+      "agreement": 0.55,
+      "cohen_kappa": 0.15094339622641512
+    },
+    "deepseek": {
+      "n": 20,
+      "accuracy_primary": 0.45,
+      "accuracy_secondary": 0.75,
+      "agreement": 0.7,
+      "cohen_kappa": 0.4285714285714285
+    },
+    "google": {
+      "n": 20,
+      "accuracy_primary": 0.55,
+      "accuracy_secondary": 0.85,
+      "agreement": 0.7,
+      "cohen_kappa": 0.3548387096774192
+    },
+    "minimax": {
+      "n": 20,
+      "accuracy_primary": 0.55,
+      "accuracy_secondary": 0.55,
+      "agreement": 0.7,
+      "cohen_kappa": 0.39393939393939387
+    },
+    "moonshot": {
+      "n": 20,
+      "accuracy_primary": 0.55,
+      "accuracy_secondary": 0.5,
+      "agreement": 0.65,
+      "cohen_kappa": 0.30000000000000004
+    },
+    "zhipu": {
+      "n": 20,
+      "accuracy_primary": 0.5,
+      "accuracy_secondary": 0.6,
+      "agreement": 0.7,
+      "cohen_kappa": 0.3999999999999999
+    }
+  },
+  "overall": {
+    "n": 140,
+    "accuracy_primary": 0.5285714285714286,
+    "accuracy_secondary": 0.6642857142857143,
+    "agreement": 0.6642857142857143,
+    "cohen_kappa": 0.3157237936772046
+  }
+}

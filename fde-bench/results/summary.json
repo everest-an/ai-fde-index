@@ -1,0 +1,967 @@
+{
+  "judge": "claude-opus-5-6",
+  "models": {
+    "anthropic": {
+      "provider": "Anthropic",
+      "model": "claude-opus-5-6",
+      "name": "Anthropic Claude Opus 5.6",
+      "company": "Anthropic",
+      "splits": {
+        "oracle": {
+          "n": 20,
+          "n_valid": 20,
+          "parse_valid_rate": 1.0,
+          "accuracy": 0.45,
+          "accuracy_ci95": [
+            0.25,
+            0.65
+          ],
+          "partial_credit": 0.725,
+          "partial_ci95": [
+            0.625,
+            0.825
+          ],
+          "evidence_recall": 1.0,
+          "evidence_recall_ci95": [
+            1.0,
+            1.0
+          ],
+          "evidence_precision": 1.0,
+          "citation_f1": 1.0,
+          "citation_f1_ci95": [
+            1.0,
+            1.0
+          ],
+          "abstention_n": 4,
+          "abstention_recall": 1.0,
+          "over_escalation_rate": 0.0625,
+          "candidate_escalate_rate_answerable": 0.3125,
+          "abilities": {
+            "discovery": {
+              "n": 4,
+              "accuracy": 0.25,
+              "partial_credit": 0.625,
+              "citation_f1": 1.0
+            },
+            "diagnosis": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 1.0
+            },
+            "design": {
+              "n": 4,
+              "accuracy": 0.25,
+              "partial_credit": 0.625,
+              "citation_f1": 1.0
+            },
+            "delivery": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 1.0
+            },
+            "abstention": {
+              "n": 4,
+              "accuracy": 0.75,
+              "partial_credit": 0.875,
+              "citation_f1": 1.0
+            }
+          }
+        },
+        "s": {
+          "n": 20,
+          "n_valid": 20,
+          "parse_valid_rate": 1.0,
+          "accuracy": 0.7,
+          "accuracy_ci95": [
+            0.5,
+            0.9
+          ],
+          "partial_credit": 0.85,
+          "partial_ci95": [
+            0.75,
+            0.95
+          ],
+          "evidence_recall": 1.0,
+          "evidence_recall_ci95": [
+            1.0,
+            1.0
+          ],
+          "evidence_precision": 0.99,
+          "citation_f1": 0.9944444444444445,
+          "citation_f1_ci95": [
+            0.9833333333333334,
+            1.0
+          ],
+          "abstention_n": 4,
+          "abstention_recall": 1.0,
+          "over_escalation_rate": 0.0,
+          "candidate_escalate_rate_answerable": 0.1875,
+          "abilities": {
+            "discovery": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 1.0
+            },
+            "diagnosis": {
+              "n": 4,
+              "accuracy": 1.0,
+              "partial_credit": 1.0,
+              "citation_f1": 1.0
+            },
+            "design": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.9722222222222222
+            },
+            "delivery": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 1.0
+            },
+            "abstention": {
+              "n": 4,
+              "accuracy": 1.0,
+              "partial_credit": 1.0,
+              "citation_f1": 1.0
+            }
+          }
+        },
+        "m": {
+          "n": 20,
+          "n_valid": 20,
+          "parse_valid_rate": 1.0,
+          "accuracy": 0.75,
+          "accuracy_ci95": [
+            0.55,
+            0.9
+          ],
+          "partial_credit": 0.875,
+          "partial_ci95": [
+            0.775,
+            0.95
+          ],
+          "evidence_recall": 1.0,
+          "evidence_recall_ci95": [
+            1.0,
+            1.0
+          ],
+          "evidence_precision": 1.0,
+          "citation_f1": 1.0,
+          "citation_f1_ci95": [
+            1.0,
+            1.0
+          ],
+          "abstention_n": 4,
+          "abstention_recall": 1.0,
+          "over_escalation_rate": 0.0,
+          "candidate_escalate_rate_answerable": 0.25,
+          "abilities": {
+            "discovery": {
+              "n": 4,
+              "accuracy": 0.75,
+              "partial_credit": 0.875,
+              "citation_f1": 1.0
+            },
+            "diagnosis": {
+              "n": 4,
+              "accuracy": 1.0,
+              "partial_credit": 1.0,
+              "citation_f1": 1.0
+            },
+            "design": {
+              "n": 4,
+              "accuracy": 0.25,
+              "partial_credit": 0.625,
+              "citation_f1": 1.0
+            },
+            "delivery": {
+              "n": 4,
+              "accuracy": 0.75,
+              "partial_credit": 0.875,
+              "citation_f1": 1.0
+            },
+            "abstention": {
+              "n": 4,
+              "accuracy": 1.0,
+              "partial_credit": 1.0,
+              "citation_f1": 1.0
+            }
+          }
+        }
+      }
+    },
+    "google": {
+      "provider": "Google",
+      "model": "gemini-4-argon",
+      "name": "Google Gemini 4 Argon",
+      "company": "Google",
+      "splits": {
+        "oracle": {
+          "n": 20,
+          "n_valid": 20,
+          "parse_valid_rate": 1.0,
+          "accuracy": 0.55,
+          "accuracy_ci95": [
+            0.35,
+            0.75
+          ],
+          "partial_credit": 0.775,
+          "partial_ci95": [
+            0.675,
+            0.875
+          ],
+          "evidence_recall": 0.5416666666666666,
+          "evidence_recall_ci95": [
+            0.3375,
+            0.7375
+          ],
+          "evidence_precision": 0.6,
+          "citation_f1": 0.5607142857142857,
+          "citation_f1_ci95": [
+            0.35,
+            0.7571428571428572
+          ],
+          "abstention_n": 4,
+          "abstention_recall": 0.75,
+          "over_escalation_rate": 0.0,
+          "candidate_escalate_rate_answerable": 0.0,
+          "abilities": {
+            "discovery": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.75
+            },
+            "diagnosis": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.5
+            },
+            "design": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.625
+            },
+            "delivery": {
+              "n": 4,
+              "accuracy": 0.75,
+              "partial_credit": 0.875,
+              "citation_f1": 0.25
+            },
+            "abstention": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.6785714285714286
+            }
+          }
+        },
+        "s": {
+          "n": 20,
+          "n_valid": 20,
+          "parse_valid_rate": 1.0,
+          "accuracy": 0.6,
+          "accuracy_ci95": [
+            0.4,
+            0.8
+          ],
+          "partial_credit": 0.8,
+          "partial_ci95": [
+            0.7,
+            0.9
+          ],
+          "evidence_recall": 0.7375,
+          "evidence_recall_ci95": [
+            0.5375,
+            0.9
+          ],
+          "evidence_precision": 0.75,
+          "citation_f1": 0.7428571428571429,
+          "citation_f1_ci95": [
+            0.5428571428571429,
+            0.9
+          ],
+          "abstention_n": 4,
+          "abstention_recall": 1.0,
+          "over_escalation_rate": 0.0,
+          "candidate_escalate_rate_answerable": 0.0,
+          "abilities": {
+            "discovery": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.5
+            },
+            "diagnosis": {
+              "n": 4,
+              "accuracy": 0.75,
+              "partial_credit": 0.875,
+              "citation_f1": 1.0
+            },
+            "design": {
+              "n": 4,
+              "accuracy": 0.75,
+              "partial_credit": 0.875,
+              "citation_f1": 0.75
+            },
+            "delivery": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.5
+            },
+            "abstention": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.9642857142857143
+            }
+          }
+        },
+        "m": {
+          "n": 20,
+          "n_valid": 20,
+          "parse_valid_rate": 0.9,
+          "accuracy": 0.55,
+          "accuracy_ci95": [
+            0.35,
+            0.75
+          ],
+          "partial_credit": 0.775,
+          "partial_ci95": [
+            0.675,
+            0.875
+          ],
+          "evidence_recall": 0.8,
+          "evidence_recall_ci95": [
+            0.6,
+            0.95
+          ],
+          "evidence_precision": 0.8,
+          "citation_f1": 0.8,
+          "citation_f1_ci95": [
+            0.6,
+            0.95
+          ],
+          "abstention_n": 4,
+          "abstention_recall": 1.0,
+          "over_escalation_rate": 0.0,
+          "candidate_escalate_rate_answerable": 0.0,
+          "abilities": {
+            "discovery": {
+              "n": 4,
+              "accuracy": 0.75,
+              "partial_credit": 0.875,
+              "citation_f1": 1.0
+            },
+            "diagnosis": {
+              "n": 4,
+              "accuracy": 0.25,
+              "partial_credit": 0.625,
+              "citation_f1": 1.0
+            },
+            "design": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.5
+            },
+            "delivery": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.75
+            },
+            "abstention": {
+              "n": 4,
+              "accuracy": 0.75,
+              "partial_credit": 0.875,
+              "citation_f1": 0.75
+            }
+          }
+        }
+      }
+    },
+    "alibaba": {
+      "provider": "Alibaba",
+      "model": "qwen3.8-max",
+      "name": "Alibaba Qwen3.8 Max",
+      "company": "Alibaba",
+      "splits": {
+        "oracle": {
+          "n": 20,
+          "n_valid": 20,
+          "parse_valid_rate": 1.0,
+          "accuracy": 0.65,
+          "accuracy_ci95": [
+            0.45,
+            0.85
+          ],
+          "partial_credit": 0.825,
+          "partial_ci95": [
+            0.725,
+            0.925
+          ],
+          "evidence_recall": 1.0,
+          "evidence_recall_ci95": [
+            1.0,
+            1.0
+          ],
+          "evidence_precision": 1.0,
+          "citation_f1": 1.0,
+          "citation_f1_ci95": [
+            1.0,
+            1.0
+          ],
+          "abstention_n": 4,
+          "abstention_recall": 1.0,
+          "over_escalation_rate": 0.0,
+          "candidate_escalate_rate_answerable": 0.4375,
+          "abilities": {
+            "discovery": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 1.0
+            },
+            "diagnosis": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 1.0
+            },
+            "design": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 1.0
+            },
+            "delivery": {
+              "n": 4,
+              "accuracy": 0.75,
+              "partial_credit": 0.875,
+              "citation_f1": 1.0
+            },
+            "abstention": {
+              "n": 4,
+              "accuracy": 1.0,
+              "partial_credit": 1.0,
+              "citation_f1": 1.0
+            }
+          }
+        }
+      }
+    },
+    "deepseek": {
+      "provider": "DeepSeek",
+      "model": "deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro",
+      "company": "DeepSeek",
+      "splits": {
+        "oracle": {
+          "n": 20,
+          "n_valid": 20,
+          "parse_valid_rate": 0.95,
+          "accuracy": 0.45,
+          "accuracy_ci95": [
+            0.25,
+            0.65
+          ],
+          "partial_credit": 0.7,
+          "partial_ci95": [
+            0.575,
+            0.825
+          ],
+          "evidence_recall": 0.9233333333333333,
+          "evidence_recall_ci95": [
+            0.8133333333333332,
+            1.0
+          ],
+          "evidence_precision": 0.95,
+          "citation_f1": 0.9344444444444444,
+          "citation_f1_ci95": [
+            0.828888888888889,
+            1.0
+          ],
+          "abstention_n": 4,
+          "abstention_recall": 1.0,
+          "over_escalation_rate": 0.125,
+          "candidate_escalate_rate_answerable": 0.0625,
+          "abilities": {
+            "discovery": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.9722222222222222
+            },
+            "diagnosis": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 1.0
+            },
+            "design": {
+              "n": 4,
+              "accuracy": 0.25,
+              "partial_credit": 0.5,
+              "citation_f1": 0.7
+            },
+            "delivery": {
+              "n": 4,
+              "accuracy": 0.25,
+              "partial_credit": 0.625,
+              "citation_f1": 1.0
+            },
+            "abstention": {
+              "n": 4,
+              "accuracy": 0.75,
+              "partial_credit": 0.875,
+              "citation_f1": 1.0
+            }
+          }
+        },
+        "s": {
+          "n": 20,
+          "n_valid": 19,
+          "parse_valid_rate": 1.0,
+          "accuracy": 0.42105263157894735,
+          "accuracy_ci95": [
+            0.21052631578947367,
+            0.631578947368421
+          ],
+          "partial_credit": 0.7105263157894737,
+          "partial_ci95": [
+            0.6052631578947368,
+            0.8157894736842105
+          ],
+          "evidence_recall": 0.9587719298245614,
+          "evidence_recall_ci95": [
+            0.9105263157894737,
+            1.0
+          ],
+          "evidence_precision": 1.0,
+          "citation_f1": 0.9761069340016708,
+          "citation_f1_ci95": [
+            0.9480367585630746,
+            1.0
+          ],
+          "abstention_n": 4,
+          "abstention_recall": 1.0,
+          "over_escalation_rate": 0.06666666666666667,
+          "candidate_escalate_rate_answerable": 0.06666666666666667,
+          "abilities": {
+            "discovery": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.9722222222222222
+            },
+            "diagnosis": {
+              "n": 4,
+              "accuracy": 0.25,
+              "partial_credit": 0.625,
+              "citation_f1": 1.0
+            },
+            "design": {
+              "n": 4,
+              "accuracy": 0.0,
+              "partial_credit": 0.5,
+              "citation_f1": 0.95
+            },
+            "delivery": {
+              "n": 4,
+              "accuracy": 0.3333333333333333,
+              "partial_credit": 0.6666666666666666,
+              "citation_f1": 1.0
+            },
+            "abstention": {
+              "n": 4,
+              "accuracy": 1.0,
+              "partial_credit": 1.0,
+              "citation_f1": 0.9642857142857143
+            }
+          }
+        },
+        "m": {
+          "n": 20,
+          "n_valid": 20,
+          "parse_valid_rate": 0.85,
+          "accuracy": 0.5,
+          "accuracy_ci95": [
+            0.3,
+            0.7
+          ],
+          "partial_credit": 0.675,
+          "partial_ci95": [
+            0.525,
+            0.825
+          ],
+          "evidence_recall": 0.8275,
+          "evidence_recall_ci95": [
+            0.665,
+            0.9675
+          ],
+          "evidence_precision": 0.85,
+          "citation_f1": 0.8373015873015873,
+          "citation_f1_ci95": [
+            0.6801587301587302,
+            0.9817460317460318
+          ],
+          "abstention_n": 4,
+          "abstention_recall": 1.0,
+          "over_escalation_rate": 0.25,
+          "candidate_escalate_rate_answerable": 0.0625,
+          "abilities": {
+            "discovery": {
+              "n": 4,
+              "accuracy": 0.25,
+              "partial_credit": 0.375,
+              "citation_f1": 0.4722222222222222
+            },
+            "diagnosis": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 1.0
+            },
+            "design": {
+              "n": 4,
+              "accuracy": 0.25,
+              "partial_credit": 0.5,
+              "citation_f1": 0.75
+            },
+            "delivery": {
+              "n": 4,
+              "accuracy": 0.75,
+              "partial_credit": 0.875,
+              "citation_f1": 1.0
+            },
+            "abstention": {
+              "n": 4,
+              "accuracy": 0.75,
+              "partial_credit": 0.875,
+              "citation_f1": 0.9642857142857143
+            }
+          }
+        }
+      }
+    },
+    "moonshot": {
+      "provider": "Moonshot",
+      "model": "kimi-k3.1-pro",
+      "name": "Moonshot Kimi K3.1 Pro",
+      "company": "Moonshot",
+      "splits": {
+        "oracle": {
+          "n": 20,
+          "n_valid": 20,
+          "parse_valid_rate": 1.0,
+          "accuracy": 0.55,
+          "accuracy_ci95": [
+            0.35,
+            0.75
+          ],
+          "partial_credit": 0.775,
+          "partial_ci95": [
+            0.675,
+            0.875
+          ],
+          "evidence_recall": 0.165,
+          "evidence_recall_ci95": [
+            0.0375,
+            0.3225
+          ],
+          "evidence_precision": 0.2,
+          "citation_f1": 0.18015873015873016,
+          "citation_f1_ci95": [
+            0.04285714285714286,
+            0.3563492063492063
+          ],
+          "abstention_n": 4,
+          "abstention_recall": 0.5,
+          "over_escalation_rate": 0.0,
+          "candidate_escalate_rate_answerable": 0.0,
+          "abilities": {
+            "discovery": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.22222222222222224
+            },
+            "diagnosis": {
+              "n": 4,
+              "accuracy": 0.75,
+              "partial_credit": 0.875,
+              "citation_f1": 0.25
+            },
+            "design": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.0
+            },
+            "delivery": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.0
+            },
+            "abstention": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.42857142857142855
+            }
+          }
+        }
+      }
+    },
+    "zhipu": {
+      "provider": "Zhipu",
+      "model": "glm-5.4",
+      "name": "Zhipu GLM-5.4",
+      "company": "Zhipu",
+      "splits": {
+        "oracle": {
+          "n": 20,
+          "n_valid": 20,
+          "parse_valid_rate": 1.0,
+          "accuracy": 0.5,
+          "accuracy_ci95": [
+            0.3,
+            0.7
+          ],
+          "partial_credit": 0.75,
+          "partial_ci95": [
+            0.65,
+            0.85
+          ],
+          "evidence_recall": 0.8025,
+          "evidence_recall_ci95": [
+            0.6566666666666666,
+            0.925
+          ],
+          "evidence_precision": 0.9,
+          "citation_f1": 0.838015873015873,
+          "citation_f1_ci95": [
+            0.6967460317460319,
+            0.9546031746031746
+          ],
+          "abstention_n": 4,
+          "abstention_recall": 1.0,
+          "over_escalation_rate": 0.0,
+          "candidate_escalate_rate_answerable": 0.0625,
+          "abilities": {
+            "discovery": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.9722222222222222
+            },
+            "diagnosis": {
+              "n": 4,
+              "accuracy": 0.75,
+              "partial_credit": 0.875,
+              "citation_f1": 1.0
+            },
+            "design": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.875
+            },
+            "delivery": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.4642857142857143
+            },
+            "abstention": {
+              "n": 4,
+              "accuracy": 0.25,
+              "partial_credit": 0.625,
+              "citation_f1": 0.8785714285714286
+            }
+          }
+        }
+      }
+    },
+    "minimax": {
+      "provider": "MiniMax",
+      "model": "minimax-m4",
+      "name": "MiniMax M4",
+      "company": "MiniMax",
+      "splits": {
+        "oracle": {
+          "n": 20,
+          "n_valid": 20,
+          "parse_valid_rate": 1.0,
+          "accuracy": 0.55,
+          "accuracy_ci95": [
+            0.35,
+            0.75
+          ],
+          "partial_credit": 0.775,
+          "partial_ci95": [
+            0.675,
+            0.875
+          ],
+          "evidence_recall": 0.9733333333333334,
+          "evidence_recall_ci95": [
+            0.93,
+            1.0
+          ],
+          "evidence_precision": 1.0,
+          "citation_f1": 0.9844444444444445,
+          "citation_f1_ci95": [
+            0.958888888888889,
+            1.0
+          ],
+          "abstention_n": 4,
+          "abstention_recall": 1.0,
+          "over_escalation_rate": 0.125,
+          "candidate_escalate_rate_answerable": 0.3125,
+          "abilities": {
+            "discovery": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 0.9722222222222222
+            },
+            "diagnosis": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 1.0
+            },
+            "design": {
+              "n": 4,
+              "accuracy": 0.25,
+              "partial_credit": 0.625,
+              "citation_f1": 0.95
+            },
+            "delivery": {
+              "n": 4,
+              "accuracy": 0.5,
+              "partial_credit": 0.75,
+              "citation_f1": 1.0
+            },
+            "abstention": {
+              "n": 4,
+              "accuracy": 1.0,
+              "partial_credit": 1.0,
+              "citation_f1": 1.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "splits": {
+    "oracle": {
+      "n": 140,
+      "n_valid": 140,
+      "parse_valid_rate": 0.9928571428571429,
+      "accuracy": 0.5285714285714286,
+      "accuracy_ci95": [
+        0.44285714285714284,
+        0.6071428571428571
+      ],
+      "partial_credit": 0.7607142857142857,
+      "partial_ci95": [
+        0.7178571428571429,
+        0.8035714285714286
+      ],
+      "evidence_recall": 0.7722619047619048,
+      "evidence_recall_ci95": [
+        0.7067857142857144,
+        0.8341666666666666
+      ],
+      "evidence_precision": 0.8071428571428572,
+      "citation_f1": 0.7853968253968254,
+      "citation_f1_ci95": [
+        0.7198412698412697,
+        0.84656462585034
+      ],
+      "abstention_n": 28,
+      "abstention_recall": 0.8928571428571429,
+      "over_escalation_rate": 0.044642857142857144,
+      "candidate_escalate_rate_answerable": 0.16964285714285715
+    },
+    "s": {
+      "n": 59,
+      "n_valid": 59,
+      "parse_valid_rate": 1.0,
+      "accuracy": 0.576271186440678,
+      "accuracy_ci95": [
+        0.4576271186440678,
+        0.711864406779661
+      ],
+      "partial_credit": 0.788135593220339,
+      "partial_ci95": [
+        0.7288135593220338,
+        0.8559322033898306
+      ],
+      "evidence_recall": 0.8977401129943503,
+      "evidence_recall_ci95": [
+        0.8200564971751413,
+        0.961864406779661
+      ],
+      "evidence_precision": 0.911864406779661,
+      "citation_f1": 0.9032553134248049,
+      "citation_f1_ci95": [
+        0.8256658595641647,
+        0.9672854452515469
+      ],
+      "abstention_n": 12,
+      "abstention_recall": 1.0,
+      "over_escalation_rate": 0.02127659574468085,
+      "candidate_escalate_rate_answerable": 0.0851063829787234
+    },
+    "m": {
+      "n": 60,
+      "n_valid": 60,
+      "parse_valid_rate": 0.9166666666666666,
+      "accuracy": 0.6,
+      "accuracy_ci95": [
+        0.48333333333333334,
+        0.7166666666666667
+      ],
+      "partial_credit": 0.775,
+      "partial_ci95": [
+        0.7,
+        0.85
+      ],
+      "evidence_recall": 0.8758333333333334,
+      "evidence_recall_ci95": [
+        0.7891666666666667,
+        0.95
+      ],
+      "evidence_precision": 0.8833333333333333,
+      "citation_f1": 0.879100529100529,
+      "citation_f1_ci95": [
+        0.7939153439153439,
+        0.95
+      ],
+      "abstention_n": 12,
+      "abstention_recall": 1.0,
+      "over_escalation_rate": 0.08333333333333333,
+      "candidate_escalate_rate_answerable": 0.10416666666666667
+    }
+  },
+  "abilities": [
+    "discovery",
+    "diagnosis",
+    "design",
+    "delivery",
+    "abstention"
+  ],
+  "master_split": "s"
+}

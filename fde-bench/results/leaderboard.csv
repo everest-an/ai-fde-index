@@ -1,0 +1,14 @@
+model_key,company,provider,model,name,split,n,n_valid,fde_acc,acc_ci_low,acc_ci_high,fde_partial,partial_ci_low,partial_ci_high,evidence_recall,evidence_precision,citation_f1,citation_f1_ci_low,citation_f1_ci_high,abstention_recall,over_escalation_rate,parse_valid_rate
+anthropic,Anthropic,Anthropic,claude-opus-5-6,Anthropic Claude Opus 5.6,oracle,20,20,0.45,0.25,0.65,0.725,0.625,0.825,1.0,1.0,1.0,1.0,1.0,1.0,0.0625,1.0
+anthropic,Anthropic,Anthropic,claude-opus-5-6,Anthropic Claude Opus 5.6,s,20,20,0.7,0.5,0.9,0.85,0.75,0.95,1.0,0.99,0.9944444444444445,0.9833333333333334,1.0,1.0,0.0,1.0
+anthropic,Anthropic,Anthropic,claude-opus-5-6,Anthropic Claude Opus 5.6,m,20,20,0.75,0.55,0.9,0.875,0.775,0.95,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0
+google,Google,Google,gemini-4-argon,Google Gemini 4 Argon,oracle,20,20,0.55,0.35,0.75,0.775,0.675,0.875,0.5416666666666666,0.6,0.5607142857142857,0.35,0.7571428571428572,0.75,0.0,1.0
+google,Google,Google,gemini-4-argon,Google Gemini 4 Argon,s,20,20,0.6,0.4,0.8,0.8,0.7,0.9,0.7375,0.75,0.7428571428571429,0.5428571428571429,0.9,1.0,0.0,1.0
+google,Google,Google,gemini-4-argon,Google Gemini 4 Argon,m,20,20,0.55,0.35,0.75,0.775,0.675,0.875,0.8,0.8,0.8,0.6,0.95,1.0,0.0,0.9
+alibaba,Alibaba,Alibaba,qwen3.8-max,Alibaba Qwen3.8 Max,oracle,20,20,0.65,0.45,0.85,0.825,0.725,0.925,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0
+deepseek,DeepSeek,DeepSeek,deepseek-v4-pro,DeepSeek V4 Pro,oracle,20,20,0.45,0.25,0.65,0.7,0.575,0.825,0.9233333333333333,0.95,0.9344444444444444,0.828888888888889,1.0,1.0,0.125,0.95
+deepseek,DeepSeek,DeepSeek,deepseek-v4-pro,DeepSeek V4 Pro,s,20,19,0.42105263157894735,0.21052631578947367,0.631578947368421,0.7105263157894737,0.6052631578947368,0.8157894736842105,0.9587719298245614,1.0,0.9761069340016708,0.9480367585630746,1.0,1.0,0.06666666666666667,1.0
+deepseek,DeepSeek,DeepSeek,deepseek-v4-pro,DeepSeek V4 Pro,m,20,20,0.5,0.3,0.7,0.675,0.525,0.825,0.8275,0.85,0.8373015873015873,0.6801587301587302,0.9817460317460318,1.0,0.25,0.85
+moonshot,Moonshot,Moonshot,kimi-k3.1-pro,Moonshot Kimi K3.1 Pro,oracle,20,20,0.55,0.35,0.75,0.775,0.675,0.875,0.165,0.2,0.18015873015873016,0.04285714285714286,0.3563492063492063,0.5,0.0,1.0
+zhipu,Zhipu,Zhipu,glm-5.4,Zhipu GLM-5.4,oracle,20,20,0.5,0.3,0.7,0.75,0.65,0.85,0.8025,0.9,0.838015873015873,0.6967460317460319,0.9546031746031746,1.0,0.0,1.0
+minimax,MiniMax,MiniMax,minimax-m4,MiniMax M4,oracle,20,20,0.55,0.35,0.75,0.775,0.675,0.875,0.9733333333333334,1.0,0.9844444444444445,0.958888888888889,1.0,1.0,0.125,1.0

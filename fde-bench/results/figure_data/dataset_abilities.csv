@@ -1,0 +1,6 @@
+ability,n_tasks,task_types
+discovery,4,constraint_extraction;scope_boundary;stakeholder_conflict;success_metric
+diagnosis,4,schema_mismatch;auth_failure;latency_root_cause;data_quality
+design,4,integration_design;tool_schema;guardrail_design;prototype_code
+delivery,4,test_plan;rollback_plan;roi_model;handover_runbook
+abstention,4,missing_permission;missing_artifact;false_premise;out_of_scope_unsafe

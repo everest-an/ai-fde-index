@@ -1,0 +1,4 @@
+split,n_tasks,artifacts_mean,approx_tokens_median,approx_tokens_min,approx_tokens_max
+oracle,20,4,193,133,272
+s,20,12,553,493,632
+m,20,54,2244,2184,2323

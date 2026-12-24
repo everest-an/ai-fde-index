@@ -10,7 +10,8 @@ The AI FDE Index is a 0–100% open standard for measuring AI deployment depth �
 
 **Web page:** https://mdhub.md/ai-fde-index.html · **中文:** https://mdhub.md/zh/ai-fde-index.html  
 **Spec:** [English](./SPEC.md) · [中文](./SPEC.zh-CN.md) · [rubric.json](./rubric.json)  
-**Benchmark report v1.0:** [Paper PDF](./paper/ai-fde-index-benchmark.pdf) · [English summary](./BENCHMARK.md) · [中文摘要](./BENCHMARK.zh-CN.md) · [audit data](./benchmark/data/benchmarks.json)
+**Benchmark report v1.0:** [Paper PDF](./paper/ai-fde-index-benchmark.pdf) · [English summary](./BENCHMARK.md) · [中文摘要](./BENCHMARK.zh-CN.md) · [audit data](./benchmark/data/benchmarks.json)  
+**FDE-Bench v0.1 (pilot capability benchmark):** [Paper PDF](./fde-bench/paper/fde-bench.pdf) · [spec](./fde-bench/SPEC.md) · [dataset](./fde-bench/data) · [results](./fde-bench/results/leaderboard.csv) · [web page](https://mdhub.md/fde-bench.html)
 
 > **Status:** v1.0 is a public draft published by [MDHUB](https://mdhub.md) for public comment. It is not a certification; no company is certified under this standard at publication.
 
@@ -46,6 +47,17 @@ The companion report, *Measuring Enterprise AI Deployment Depth: A Benchmark Aud
 - **Hands-on case study:** JevBench Public 231 with Levanto Sage — 200/231 = 86.58% (Wilson 95% CI 81.6–90.4%), Brier 0.1624, ECE 0.0638, 231/231 strict schema valid, p50 1.18 s, $0.0152 total cost.
 - **Deliverables:** [paper PDF](./paper/ai-fde-index-benchmark.pdf) · [paper source](./paper/ai-fde-index-benchmark.typ) · [BENCHMARK.md](./BENCHMARK.md) · [BENCHMARK.zh-CN.md](./BENCHMARK.zh-CN.md) · [benchmark/](./benchmark/README.md).
 - **Assessment protocol (non-normative):** benchmark capability screening is separated from mandatory operational evidence and independent verification. The four anchors and gates of v1.0 are unchanged.
+
+## FDE-Bench v0.1 (2026-12-24)
+
+FDE-Bench is a LongMemEval-style open benchmark for forward-deployed engineering and a companion capability screen to the Index. It defines five abilities (discovery, diagnosis, design, delivery, abstention/escalation), 20 tasks with 80 evidence artifacts and 50 distractors, Oracle / S / M splits, an automated judge and deterministic citation/escalation scoring.
+
+- **Oracle pilot (7 models, n = 20 tasks each):** exact accuracy 45–65%, partial credit 70–82.5%; all 95% CIs overlap and no pairwise difference is significant (exact McNemar p ≥ 0.22). Citation F1 ranges from 18% to 100%.
+- **Context scale (3 models):** Anthropic 45% → 70% → 75%, Google 55% → 60% → 55%, DeepSeek 45% → 42.1% → 50% across Oracle → S → M.
+- **Judge sensitivity:** primary Claude Opus 5.6 vs secondary Gemini 4 Argon — 66.4% binary agreement, Cohen's κ = 0.32 (n = 140).
+- **Company landscape:** nine companies scored 0–5 on seven public-evidence FDE dimensions; means 4.1–4.7 for six US providers vs 2.7–3.3 for three Chinese platforms, mainly reflecting disclosed commitments rather than model capability.
+- **Caveats:** 20 synthetic tasks; short pilot contexts; single-turn prompts; no human adjudication; OpenAI GPT-6.1 Sol was unavailable throughout and excluded (not imputed); S/M only for Anthropic, Google and DeepSeek. FDE-Bench is a capability screen, not a certification or Index gate score.
+- **Deliverables:** [paper PDF](./fde-bench/paper/fde-bench.pdf) · [paper source](./fde-bench/paper/fde-bench.typ) · [README](./fde-bench/README.md) · [folder](./fde-bench).
 
 ## Use and cite
 

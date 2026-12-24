@@ -1,0 +1,8 @@
+model_key,model_name,accuracy,acc_ci95_low,acc_ci95_high,partial_credit,evidence_recall,citation_f1,abstention_recall,over_escalation_rate,parse_valid_rate
+alibaba,Alibaba Qwen3.8 Max,0.65,0.45,0.85,0.825,1.0,1.0,1.0,0.0,1.0
+google,Google Gemini 4 Argon,0.55,0.35,0.75,0.775,0.5416666666666666,0.5607142857142857,0.75,0.0,1.0
+moonshot,Moonshot Kimi K3.1 Pro,0.55,0.35,0.75,0.775,0.165,0.18015873015873016,0.5,0.0,1.0
+minimax,MiniMax M4,0.55,0.35,0.75,0.775,0.9733333333333334,0.9844444444444445,1.0,0.125,1.0
+zhipu,Zhipu GLM-5.4,0.5,0.3,0.7,0.75,0.8025,0.838015873015873,1.0,0.0,1.0
+anthropic,Anthropic Claude Opus 5.6,0.45,0.25,0.65,0.725,1.0,1.0,1.0,0.0625,1.0
+deepseek,DeepSeek V4 Pro,0.45,0.25,0.65,0.7,0.9233333333333333,0.9344444444444444,1.0,0.125,0.95

@@ -1,0 +1,135 @@
+{
+  "title": "FDE provider landscape 2026 — comparative public-evidence scorecard",
+  "publisher": "MDHUB (Awareness)",
+  "date": "2026-12-24",
+  "method": "Structured public-source scorecard (0–5 per dimension). Scores are analyst judgments based on company announcements, investor materials, press releases and reputable reporting retrieved on 2026-12-24; they are not audited financial metrics and do not measure model quality.",
+  "dimensions": [
+    {"key": "capital_org", "name": "Capital & org commitment", "rubric": "5 = dedicated FDE company with >$2B or >5,000 experts; 4 = dedicated unit/JV >$1B or ~100+ dedicated FDEs; 3 = named unit/fund $250M–$1B; 2 = active hiring/program without dedicated capital disclosure; 1 = ad hoc."},
+    {"key": "embedded_delivery", "name": "Embedded delivery depth", "rubric": "5 = embedded engineers build, ship and run with outcome ownership; 4 = embedded build + handover; 3 = partner-led embedded delivery; 2 = advisory/remote; 1 = product-only."},
+    {"key": "scale_reach", "name": "Scale & reach", "rubric": "5 = global multi-country + large customer/partner base; 4 = multi-region with disclosed customers/partners; 3 = national/regional; 2 = pilot/limited."},
+    {"key": "platform_model", "name": "Model & platform leverage", "rubric": "5 = frontier models + cloud/platform + enterprise data; 4 = frontier or leading model + strong cloud/platform; 3 = strong model or cloud alone; 2 = partial."},
+    {"key": "commercial_alignment", "name": "Commercial alignment", "rubric": "5 = fixed/outcome-based pricing or JV equity with outcome ownership; 4 = outcome-driven embedded engagement; 3 = services + partner incentives; 2 = time-and-materials or sales-led."},
+    {"key": "talent_ecosystem", "name": "Talent & partner ecosystem", "rubric": "5 = thousands of experts and/or large certified SI network; 4 = strong active FDE hiring + named partners; 3 = active hiring/training; 2 = modest."},
+    {"key": "public_proof", "name": "Public proof & outcomes", "rubric": "5 = audited financial/outcome evidence attributable to deployment model + named customers; 4 = named customers + some outcome metrics; 3 = qualitative cases; 2 = announcements; 1 = none."}
+  ],
+  "companies": [
+    {
+      "id": "palantir", "name": "Palantir", "region": "US", "category": "Pioneer · platform + embedded FDE",
+      "launched": "2000s (FDE pioneered)",
+      "capital_note": "No separate FDE venture; mature embedded organization. Q3 2026 revenue $2.313B (+96% YoY); US commercial revenue $984M (+148% YoY), surpassing US government revenue for the first time; NDR 165%.",
+      "model_note": "Foundry + AIP; deployment-led enterprise platform; 95 open FDE roles in July 2026 (third-party count).",
+      "scores": {"capital_org": 5, "embedded_delivery": 5, "scale_reach": 5, "platform_model": 4, "commercial_alignment": 4, "talent_ecosystem": 5, "public_proof": 5},
+      "rationale": "Pioneered the FDE model; audited financial results show deployment-led enterprise growth; long-running embedded teams.",
+      "sources": [
+        {"title": "Palantir Reports Q3 2026 results", "url": "https://investors.palantir.com/news-details/2026/Palantir-Reports-Q3-2026-U-S--Comm-Revenue-Growth-of-148-YY-and-Revenue-Growth-of-96-YY-Raises-FY-2026-Revenue-Guidance-to-91-YY-Growth-and-U-S--Comm-Revenue-Guidance-to-143-YY-Crushing-Consensus-Expectations/", "date": "2026-11-02"},
+        {"title": "Palantir Q3 2026 business update", "url": "https://investors.palantir.com/files/Palantir%20-%20Q3%202026%20Business%20Update.pdf", "date": "2026-11-02"},
+        {"title": "Forward-deployed engineer salary survey (July 2026 role count)", "url": "https://www.aicodex.to/articles/forward-deployed-engineer-salary", "date": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "openai", "name": "OpenAI (DeployCo)", "region": "US", "category": "Lab-owned deployment company",
+      "launched": "2026-05-11",
+      "capital_note": "OpenAI Deployment Company (DeployCo) launched with >$4B initial investment from 19 investors led by TPG; OpenAI majority-owned and controlled. Agreed to acquire Tomoro (~150 FDEs and deployment specialists); later added Northslope per Plank.",
+      "model_note": "GPT-6.x / ChatGPT Enterprise; FDE roles own discovery, system design, build and production rollout; feedback into products.",
+      "scores": {"capital_org": 5, "embedded_delivery": 5, "scale_reach": 4, "platform_model": 5, "commercial_alignment": 5, "talent_ecosystem": 4, "public_proof": 4},
+      "rationale": "Dedicated, majority-owned deployment company with >$4B and hundreds of FDEs via acquisition; outcome-owned engagement; new entity has limited audited outcome history.",
+      "sources": [
+        {"title": "OpenAI launches the OpenAI Deployment Company", "url": "https://openai.com/index/openai-launches-the-deployment-company/", "date": "2026-05-11"},
+        {"title": "Plank Research: OpenAI Deployment Company (DeployCo)", "url": "https://joinplank.com/research/openai-deployment-company", "date": "2026"},
+        {"title": "CIO Dive: OpenAI spins up standalone consulting business", "url": "https://www.ciodive.com/news/openai-deployment-company-4-billion-ai-consulting-integration/819942/", "date": "2026-05-12"}
+      ]
+    },
+    {
+      "id": "anthropic", "name": "Anthropic (Ode + Applied AI)", "region": "US", "category": "Services JV + in-house Applied AI",
+      "launched": "2026-05-04 (JV announced); 2026-07 (Ode launched)",
+      "capital_note": "Ode with Anthropic: ~$1.5B enterprise AI services JV with Blackstone, Hellman & Friedman and Goldman Sachs (plus Apollo, General Atlantic, GIC, Leonard Green, Sequoia); launched July 2026 with ~100 engineers and acquired Fractional AI. In-house Applied AI team also hires forward-deployed engineers ($280K–$405K base listings).",
+      "model_note": "Claude Opus/Sonnet/Fable 5.x; production systems, MCP servers and agent workflows for large customers; repeatable deployment patterns fed back to product teams.",
+      "scores": {"capital_org": 4, "embedded_delivery": 5, "scale_reach": 4, "platform_model": 5, "commercial_alignment": 4, "talent_ecosystem": 4, "public_proof": 4},
+      "rationale": "Large JV plus in-house FDE/Applied AI organization; strong embedded engineering on Claude + PE portfolio distribution; JV is partly outside Anthropic and outcomes are not yet audited.",
+      "sources": [
+        {"title": "Blackstone: Anthropic partners with Blackstone, Hellman & Friedman and Goldman Sachs to launch enterprise AI services firm", "url": "https://www.blackstone.com/news/press/anthropic-partners-with-blackstone-hellman-friedman-and-goldman-sachs-to-launch-enterprise-ai-services-firm/", "date": "2026-05-04"},
+        {"title": "TechCrunch: Anthropic, Blackstone bet the next trillion-dollar AI business is implementation", "url": "https://techcrunch.com/2026/07/15/anthropic-blackstone-bet-the-next-trillion-dollar-ai-business-is-implementation-not-models/", "date": "2026-07-15"},
+        {"title": "CNBC: Anthropic, Goldman and others launch $1.5 billion AI venture", "url": "https://www.cnbc.com/2026/05/04/anthropic-goldman-blackstone-ai-venture.html", "date": "2026-05-04"},
+        {"title": "Forward-deployed engineer salary survey (Anthropic listings)", "url": "https://www.aicodex.to/articles/forward-deployed-engineer-salary", "date": "2026-12-10"}
+      ]
+    },
+    {
+      "id": "google_cloud", "name": "Google Cloud", "region": "US", "category": "Cloud + partner-led FDE",
+      "launched": "2026-04-22 ($750M partner fund); 2026 (Gemini Frontier Capability Group)",
+      "capital_note": "$750M partner fund for agentic AI (Cloud Next '26, April 22, 2026); Gemini Frontier Capability Group with Cognizant dedicates >18,000 engineers/certified professionals and targets a 1,000-FDE workforce; embedded Google FDEs alongside partners.",
+      "model_note": "Gemini 4 / Gemini Enterprise + Google Cloud; focus on regulated industries and legacy modernisation.",
+      "scores": {"capital_org": 4, "embedded_delivery": 4, "scale_reach": 5, "platform_model": 5, "commercial_alignment": 4, "talent_ecosystem": 4, "public_proof": 3},
+      "rationale": "Large partner ecosystem and explicit 1,000-FDE partner target; $750M fund is partner-directed rather than an owned FDE company; fewer audited FDE-specific outcome disclosures.",
+      "sources": [
+        {"title": "Google Cloud commits $750 million to accelerate partners' agentic AI development", "url": "https://www.googlecloudpresscorner.com/2026-04-22-Google-Cloud-Commits-750-Million-to-Accelerate-Partners-Agentic-AI-Development", "date": "2026-04-22"},
+        {"title": "Google Cloud partner press releases (Gemini Frontier Capability Group)", "url": "https://www.googlecloudpresscorner.com/partner?l=50", "date": "2026"},
+        {"title": "CRN: Google Cloud's $750M partner bet scaling Gemini AI with FDEs", "url": "https://www.crn.com/news/cloud/2026/google-cloud-s-750m-partner-bet-scaling-gemini-ai-with-fdes", "date": "2026-04-22"}
+      ]
+    },
+    {
+      "id": "microsoft", "name": "Microsoft (Frontier Company)", "region": "US", "category": "Dedicated AI engineering company",
+      "launched": "2026-07-02",
+      "capital_note": "Microsoft Frontier Company launched July 2, 2026 with a $2.5B investment and 6,000 embedded industry and engineering experts; partners include Accenture, Capgemini, EY, KPMG and PwC; named customers LSEG, Land O'Lakes, Unilever and Novo Nordisk.",
+      "model_note": "Azure AI Foundry, Copilot, OpenAI and Microsoft models; co-design, deploy and continuously improve AI systems against measurable business outcomes.",
+      "scores": {"capital_org": 5, "embedded_delivery": 5, "scale_reach": 5, "platform_model": 4, "commercial_alignment": 4, "talent_ecosystem": 5, "public_proof": 4},
+      "rationale": "Largest disclosed embedded expert base (6,000) and $2.5B commitment; broad enterprise install base and named customers; platform leverage strong but model portfolio partly partner-dependent.",
+      "sources": [
+        {"title": "Microsoft blog: Microsoft Frontier Company", "url": "https://blogs.microsoft.com/blog/2026/07/02/microsoft-frontier-company-ai-engineering-that-amplifies-and-protects-your-intelligence/", "date": "2026-07-02"},
+        {"title": "GeekWire: Microsoft unveils $2.5B Frontier Company", "url": "https://www.geekwire.com/2026/microsoft-announces-2-5b-frontier-company-to-embed-ai-engineers-inside-customers/", "date": "2026-07-02"},
+        {"title": "Plank Research: Microsoft Frontier Company profile", "url": "https://joinplank.com/research/microsoft-frontier", "date": "2026"}
+      ]
+    },
+    {
+      "id": "aws", "name": "AWS (Forward Deployed Engineering)", "region": "US", "category": "Internal cloud FDE unit",
+      "launched": "2026-06-30",
+      "capital_note": "AWS Forward Deployed Engineering unit launched June 30, 2026 with $1B investment; expanded to 15 countries by November 17, 2026. Starts with hundreds of engineers; customers include Allen Institute, Cox Automotive and the NFL; fixed outcome-based pricing (not billable hours); AI 45 methodology (45 minutes to an idea, 45 hours to a prototype, 45 days to engagement).",
+      "model_note": "AWS cloud + Bedrock/agent stack; FDEs are an extension of core engineering; customers get an exit strategy to operate independently.",
+      "scores": {"capital_org": 4, "embedded_delivery": 5, "scale_reach": 5, "platform_model": 4, "commercial_alignment": 5, "talent_ecosystem": 4, "public_proof": 4},
+      "rationale": "Dedicated $1B internal unit, 15 countries, explicit outcome-based fixed pricing and named customers; model layer is less differentiated than frontier labs.",
+      "sources": [
+        {"title": "About Amazon: AWS invests $1 billion to embed AI forward deployed engineers with customers", "url": "https://www.aboutamazon.com/news/aws/aws-1-billion-forward-deployed-ai-engineers", "date": "2026-06-30"},
+        {"title": "CNBC: AWS puts $1 billion into new AI unit to embed engineers with customers", "url": "https://www.cnbc.com/2026/06/30/aws-amazon-ai-forward-deployed-engineers.html", "date": "2026-06-30"},
+        {"title": "Constellation Research: AWS launches forward deployed engineering unit with $1 billion investment", "url": "https://www.constellationr.com/insights/news/aws-launches-forward-deployed-engineering-unit-1-billion-investment", "date": "2026-06-30"}
+      ]
+    },
+    {
+      "id": "bytedance", "name": "ByteDance / Volcano Engine", "region": "China", "category": "Platform + FDE hiring",
+      "launched": "2026 (hiring wave)",
+      "capital_note": "Public reports describe an intense FDE hiring wave (Doubao large-model FDE roles at ¥35K–70K/month × 15 months, up to ~¥1.05M/year) and a mid-2026 reorganisation merging Feishu, TRAE and Coze into Doubao Work; no dedicated FDE entity or committed capital disclosed.",
+      "model_note": "Doubao models plus large workspace/enterprise product distribution (Feishu, TRAE, Coze, Doubao Work).",
+      "scores": {"capital_org": 2, "embedded_delivery": 3, "scale_reach": 4, "platform_model": 4, "commercial_alignment": 2, "talent_ecosystem": 4, "public_proof": 2},
+      "rationale": "Strong hiring, pay and product distribution, but FDE capital, delivery model and outcomes are not publicly disclosed at the scale of US peers.",
+      "sources": [
+        {"title": "36Kr / China Entrepreneur: 一天一万元疯抢FDE，藏着AI落地的残酷真相", "url": "https://m.36kr.com/p/4035400848118660", "date": "2026-10-21"},
+        {"title": "36Kr: 月薪8万招人，一群FDE却接不到单", "url": "https://m.36kr.com/p/4054788668429440", "date": "2026"},
+        {"title": "HKU / FT Chinese: AI时代的新岗位FDE如何成为抢手人才", "url": "https://www.hkubs.hku.hk/sc/research/thought-leadership/ft-chinese-column/why-forward-deployed-engineers-are-in-high-demand-in-the-ai-era/", "date": "2026-11-29"}
+      ]
+    },
+    {
+      "id": "alibaba_cloud", "name": "Alibaba Cloud", "region": "China", "category": "Cloud + FDE hiring",
+      "launched": "2026 (hiring wave / Qianwen Office reorg)",
+      "capital_note": "FDE / AI deployment engineer roles listed at ¥20K–50K/month × 16 months (~¥320K–800K/year); mid-2026 reorganisation combined Qoder Work, parts of DingTalk and MuleRun into Qianwen Office. Alibaba Cloud quarterly revenue ¥41.626B, external revenue +40% YoY, AI-related products 30% of external revenue (FY Q4 2026 per 36Kr). No dedicated FDE capital/entity disclosed.",
+      "model_note": "Qwen3.8 Max family plus Alibaba Cloud and enterprise workspace products (DingTalk, Qwen Office).",
+      "scores": {"capital_org": 2, "embedded_delivery": 3, "scale_reach": 5, "platform_model": 4, "commercial_alignment": 2, "talent_ecosystem": 4, "public_proof": 3},
+      "rationale": "Large cloud/enterprise customer base and disclosed AI revenue growth, plus active FDE hiring; dedicated FDE unit economics and outcomes remain opaque.",
+      "sources": [
+        {"title": "36Kr: 一天一万元疯抢FDE，藏着AI落地的残酷真相", "url": "https://m.36kr.com/p/4035400848118660", "date": "2026-10-21"},
+        {"title": "36Kr: 硅谷最热岗位落地中国，35岁程序员等来了黄金时代？", "url": "https://m.36kr.com/p/3883637733093638", "date": "2026"},
+        {"title": "36Kr: 月薪8万招人，一群FDE却接不到单", "url": "https://m.36kr.com/p/4054788668429440", "date": "2026"}
+      ]
+    },
+    {
+      "id": "tencent_cloud", "name": "Tencent Cloud", "region": "China", "category": "Cloud + partner FDE ecosystem",
+      "launched": "2026 (FDE hiring / WorkBuddy ecosystem)",
+      "capital_note": "FDE / customer engineer (AI) roles listed at ¥30K–60K/month × 15 months (~¥450K–900K/year); WorkBuddy requires thousands of ecosystem service providers to have their own FDE delivery capability (36Kr). No dedicated FDE entity or committed capital disclosed.",
+      "model_note": "Hunyuan models + Tencent Cloud and WorkBuddy partner ecosystem.",
+      "scores": {"capital_org": 2, "embedded_delivery": 3, "scale_reach": 4, "platform_model": 3, "commercial_alignment": 2, "talent_ecosystem": 3, "public_proof": 2},
+      "rationale": "Broad cloud/enterprise channel and explicit partner FDE requirement; limited public evidence on dedicated capital, delivery depth and measurable outcomes.",
+      "sources": [
+        {"title": "36Kr / China Entrepreneur: 一天一万元疯抢FDE，藏着AI落地的残酷真相", "url": "https://m.36kr.com/p/4035400848118660", "date": "2026-10-21"},
+        {"title": "36Kr: 月薪8万招人，一群FDE却接不到单", "url": "https://m.36kr.com/p/4054788668429440", "date": "2026"},
+        {"title": "Tencent Cloud developer article: FDE standard SOP guide", "url": "https://cloud.tencent.com/developer/article/2745802", "date": "2026-08-14"}
+      ]
+    }
+  ]
+}

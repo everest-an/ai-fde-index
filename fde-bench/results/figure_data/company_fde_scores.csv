@@ -1,0 +1,10 @@
+company,region,category,capital_org,embedded_delivery,scale_reach,platform_model,commercial_alignment,talent_ecosystem,public_proof,mean
+Palantir,US,Pioneer · platform + embedded FDE,5,5,5,4,4,5,5,4.71
+OpenAI (DeployCo),US,Lab-owned deployment company,5,5,4,5,5,4,4,4.57
+Anthropic (Ode + Applied AI),US,Services JV + in-house Applied AI,4,5,4,5,4,4,4,4.29
+Google Cloud,US,Cloud + partner-led FDE,4,4,5,5,4,4,3,4.14
+Microsoft (Frontier Company),US,Dedicated AI engineering company,5,5,5,4,4,5,4,4.57
+AWS (Forward Deployed Engineering),US,Internal cloud FDE unit,4,5,5,4,5,4,4,4.43
+ByteDance / Volcano Engine,China,Platform + FDE hiring,2,3,4,4,2,4,2,3
+Alibaba Cloud,China,Cloud + FDE hiring,2,3,5,4,2,4,3,3.29
+Tencent Cloud,China,Cloud + partner FDE ecosystem,2,3,4,3,2,3,2,2.71

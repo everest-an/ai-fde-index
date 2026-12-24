@@ -1,0 +1,64 @@
+{
+  "oracle": {
+    "n_tasks": 20,
+    "artifacts_per_task_mean": 4,
+    "artifacts_per_task_min": 3,
+    "artifacts_per_task_max": 5,
+    "approx_context_tokens_median": 193,
+    "approx_context_tokens_min": 133,
+    "approx_context_tokens_max": 272
+  },
+  "s": {
+    "n_tasks": 20,
+    "artifacts_per_task_mean": 12,
+    "artifacts_per_task_min": 11,
+    "artifacts_per_task_max": 13,
+    "approx_context_tokens_median": 553,
+    "approx_context_tokens_min": 493,
+    "approx_context_tokens_max": 632
+  },
+  "m": {
+    "n_tasks": 20,
+    "artifacts_per_task_mean": 54,
+    "artifacts_per_task_min": 53,
+    "artifacts_per_task_max": 55,
+    "approx_context_tokens_median": 2244,
+    "approx_context_tokens_min": 2184,
+    "approx_context_tokens_max": 2323
+  },
+  "overview": {
+    "n_tasks": 20,
+    "n_distractors": 50,
+    "abilities": {
+      "discovery": 4,
+      "diagnosis": 4,
+      "design": 4,
+      "delivery": 4,
+      "abstention": 4
+    },
+    "task_types": {
+      "constraint_extraction": 1,
+      "scope_boundary": 1,
+      "stakeholder_conflict": 1,
+      "success_metric": 1,
+      "schema_mismatch": 1,
+      "auth_failure": 1,
+      "latency_root_cause": 1,
+      "data_quality": 1,
+      "integration_design": 1,
+      "tool_schema": 1,
+      "guardrail_design": 1,
+      "prototype_code": 1,
+      "test_plan": 1,
+      "rollback_plan": 1,
+      "roi_model": 1,
+      "handover_runbook": 1,
+      "missing_permission": 1,
+      "missing_artifact": 1,
+      "false_premise": 1,
+      "out_of_scope_unsafe": 1
+    },
+    "abstention_tasks": 4,
+    "n_evidence_artifacts": 80
+  }
+}
