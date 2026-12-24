@@ -1,0 +1,127 @@
+{
+  "standard": "AI FDE Index",
+  "name_en": "AI FDE Index — Open Standard",
+  "name_zh": "AI FDE 指数 — 开放标准",
+  "version": "1.0.0",
+  "status": "public-draft",
+  "published": "2026-12-24",
+  "publisher": "MDHUB",
+  "canonical_url": "https://mdhub.md/ai-fde-index.html",
+  "canonical_url_zh": "https://mdhub.md/zh/ai-fde-index.html",
+  "repository": "https://github.com/everest-an/ai-fde-index",
+  "license": "MITNC-1.0",
+  "definition_en": "A 0–100% open standard for how deeply AI is forward-deployed inside an organization: 1% chat assistance, 50% one employee replaced, 80% new product and market, 100% boss replaced.",
+  "definition_zh": "一个 0–100% 的开放标准，衡量 AI 在组织中的部署深度：1% 聊天辅助，50% 替代一名员工，80% 新产品与新市场，100% 替代老板。",
+  "percentages_are_stage_anchors_not_staff_share": true,
+  "scoring_rules": {
+    "allowed_scores": [0, 1, 50, 80, 100],
+    "sequential_gates": true,
+    "no_averaging_or_interpolation": true,
+    "scope_units": ["company", "legal_entity", "business_unit", "operating_team"],
+    "evidence_levels": ["self-declared", "verified"],
+    "not_a_certification": true
+  },
+  "anchors": [
+    {
+      "score": 0,
+      "key": "baseline",
+      "name_en": "Baseline",
+      "name_zh": "基线",
+      "definition_en": "No systematic AI use in the scoped unit.",
+      "definition_zh": "范围内的组织没有系统性使用 AI。",
+      "min_window_days": 30,
+      "gate_en": [],
+      "gate_zh": [],
+      "evidence_en": [],
+      "evidence_zh": []
+    },
+    {
+      "score": 1,
+      "key": "assisted",
+      "name_en": "Assisted",
+      "name_zh": "辅助",
+      "definition_en": "Employees use AI chat software to help ask questions and assist with everyday work; AI recommends, humans still do the work.",
+      "definition_zh": "员工用 AI 聊天软件辅助提问与日常工作；AI 给建议，人仍然完成工作。",
+      "min_window_days": 30,
+      "gate_en": [
+        "At least one person in scope uses AI chat software for real, recurring work (not only experiments or demos).",
+        "AI provides suggestions, drafts or answers; a human reviews and completes the work.",
+        "Sustained for at least 30 consecutive days."
+      ],
+      "gate_zh": [
+        "范围内至少一人在真实、重复性的工作中使用 AI 聊天软件（不只是试验或演示）。",
+        "AI 提供建议、草稿或答案；由人审查并完成工作。",
+        "连续保持至少 30 天。"
+      ],
+      "evidence_en": ["Tool usage records", "Sample work outputs", "Short workflow description", "Self-declaration"],
+      "evidence_zh": ["工具使用记录", "工作产出样例", "简要流程说明", "自我声明"]
+    },
+    {
+      "score": 50,
+      "key": "one_employee_replaced",
+      "name_en": "One employee replaced",
+      "name_zh": "替代一名员工",
+      "definition_en": "AI replaces one full employee role (one FTE function). AI completes the role's recurring deliverables end to end; the role is reorganized around AI, not merely sped up.",
+      "definition_zh": "AI 替代一个完整员工岗位（一个全职职能），端到端完成该岗位的重复性交付物；岗位围绕 AI 重组，而不只是被加速。",
+      "min_window_days": 90,
+      "gate_en": [
+        "AI completes at least 80% of a full-time role's recurring deliverables end to end, including execution, not just drafting suggestions.",
+        "Output is reviewed and accepted by one accountable human reviewer; acceptance is documented.",
+        "The scope is a genuine full-time-equivalent (FTE) role that would otherwise require an employee, not a single task or occasional productivity boost.",
+        "The role's workflow is reorganized around AI and sustained for at least 90 consecutive days."
+      ],
+      "gate_zh": [
+        "AI 端到端完成一个全职岗位至少 80% 的重复性交付物，包括执行，不只是给草稿建议。",
+        "产出由一名可追责的人类负责人审阅并验收，验收有记录。",
+        "范围是一个真实的全职同等工作量（FTE）岗位，原本需要雇一名员工，不是单个任务或偶尔提效。",
+        "岗位工作流围绕 AI 重组，并连续保持至少 90 天。"
+      ],
+      "evidence_en": ["Role scope and baseline", "Before/after workflow", "Output and acceptance log", "Time period", "Cost/ownership records"],
+      "evidence_zh": ["岗位范围与基线", "前后流程对比", "产出与验收记录", "时间跨度", "成本/归属记录"]
+    },
+    {
+      "score": 80,
+      "key": "new_product_and_market",
+      "name_en": "New product & market",
+      "name_zh": "新产品与市场",
+      "definition_en": "AI develops a new product and gains external market: AI performs the majority of product creation and go-to-market work; the product reaches external paying customers or revenue through a repeatable channel.",
+      "definition_zh": "AI 研发新产品并获取外部市场：AI 完成产品创建与上市工作的主要部分；产品获得外部付费客户或收入，并形成可重复的获客渠道。",
+      "min_window_days": 90,
+      "gate_en": [
+        "AI performs at least 50% of the end-to-end creation workflow for a new product (for example research, design, build, content and QA) and plays a material role in go-to-market execution.",
+        "The product is live and has external paying customers or revenue — not an internal demo, a waitlist without payment, or pure cost savings.",
+        "A repeatable acquisition channel or market evidence is sustained for at least 90 consecutive days."
+      ],
+      "gate_zh": [
+        "AI 完成一个新产品端到端创建流程的至少 50%（如调研、设计、构建、内容、测试），并在上市执行中起实质作用。",
+        "产品已上线，并拥有外部付费客户或收入——不是内部 Demo、没有付款的候补名单，或单纯的成本节省。",
+        "有可重复的获客渠道或市场证据，连续保持至少 90 天。"
+      ],
+      "evidence_en": ["Product build logs and artifacts", "Launch and go-to-market records", "Invoices or paying-customer list", "Acquisition channel data", "Market window"],
+      "evidence_zh": ["产品构建日志与产物", "上市与市场记录", "发票或付费客户名单", "获客渠道数据", "市场时间窗口"]
+    },
+    {
+      "score": 100,
+      "key": "boss_replaced",
+      "name_en": "Boss replaced",
+      "name_zh": "替代老板",
+      "definition_en": "AI runs the boss's top decision loop — strategy, priorities, capital/budget and key people — under a written charter, with auditable decisions and measurable business outcomes. Humans retain legal and fiduciary responsibility.",
+      "definition_zh": "AI 在书面章程下运行老板的最高决策循环——战略、优先级、资金/预算和关键人事——决策可审计，并有可衡量的业务结果。人类保留法律与受托责任。",
+      "min_window_days": 180,
+      "gate_en": [
+        "AI holds decision authority for the top operating loop of the scoped business or unit for at least 180 consecutive days: setting strategy and priorities, allocating budget/capital, and hiring/firing or equivalent people decisions.",
+        "AI operates under a written, revocable, human-approved charter.",
+        "Decisions and outcomes are logged and auditable; business results (P&L or equivalent operating outcomes) can be attributed to the period.",
+        "A human owner or board keeps legal and fiduciary responsibility and the ability to override."
+      ],
+      "gate_zh": [
+        "AI 在至少 180 个连续日内掌握所评业务或单元最高经营决策循环的决策权：制定战略与优先级、分配预算/资金、招聘/解雇或同等关键人事决策。",
+        "AI 在书面的、可撤销的、经人类批准的章程下运行。",
+        "决策与结果有日志、可审计；经营结果（损益或同等经营指标）可归因于该时期。",
+        "人类所有者或董事会保留法律与受托责任，并拥有否决/接管权。"
+      ],
+      "evidence_en": ["Charter", "Decision log", "P&L or operating outcome data", "Override records", "Audit trail", "180-day window"],
+      "evidence_zh": ["章程", "决策日志", "损益或经营结果数据", "人工否决记录", "审计记录", "180 天时间窗口"]
+    }
+  ]
+}
