@@ -9,7 +9,8 @@
 The AI FDE Index is a 0–100% open standard for measuring AI deployment depth — from employees using AI chat to ask questions, to replacing an employee, to developing new products and winning markets, to replacing the boss's decision loop.
 
 **Web page:** https://mdhub.md/ai-fde-index.html · **中文:** https://mdhub.md/zh/ai-fde-index.html  
-**Spec:** [English](./SPEC.md) · [中文](./SPEC.zh-CN.md) · [rubric.json](./rubric.json)
+**Spec:** [English](./SPEC.md) · [中文](./SPEC.zh-CN.md) · [rubric.json](./rubric.json)  
+**Benchmark report v1.0:** [Paper PDF](./paper/ai-fde-index-benchmark.pdf) · [English summary](./BENCHMARK.md) · [中文摘要](./BENCHMARK.zh-CN.md) · [audit data](./benchmark/data/benchmarks.json)
 
 > **Status:** v1.0 is a public draft published by [MDHUB](https://mdhub.md) for public comment. It is not a certification; no company is certified under this standard at publication.
 
@@ -35,6 +36,16 @@ The AI FDE Index is a 0–100% open standard for measuring AI deployment depth �
 ## Why this standard
 
 Most "AI adoption" claims count licenses or prompts. The AI FDE Index asks what actually changed: whose work does AI do, what new value does it create, and who makes the final decisions. **FDE** stands for **Forward-Deployed Execution**: AI placed inside real work with context, tools and accountability — not just a chat window.
+
+## Benchmark report v1.0 (2026-12-24)
+
+The companion report, *Measuring Enterprise AI Deployment Depth: A Benchmark Audit and Assessment Protocol for the AI FDE Index*, audits 20 industry-standard benchmarks against seven gate-aligned criteria and maps them to the 14 normative gate conditions in SPEC v1.0.
+
+- **Headline result:** mean audit scores rise from 2.5/14 at 1% to 8.8/14 at 50% and 10.0/14 at 80%, then fall to 3.5/14 at 100% — but **0 of 14 gate conditions are directly measured** by any audited benchmark (7 partial, 7 none).
+- **Central conclusion:** benchmarks can falsify a capability claim, but they cannot certify deployment depth. Governance and accountability score zero for 19 of 20 benchmarks; no benchmark verifies external paying customers, a 90-day acquisition channel, a written charter, people decisions, or fiduciary override.
+- **Hands-on case study:** JevBench Public 231 with Levanto Sage — 200/231 = 86.58% (Wilson 95% CI 81.6–90.4%), Brier 0.1624, ECE 0.0638, 231/231 strict schema valid, p50 1.18 s, $0.0152 total cost.
+- **Deliverables:** [paper PDF](./paper/ai-fde-index-benchmark.pdf) · [paper source](./paper/ai-fde-index-benchmark.typ) · [BENCHMARK.md](./BENCHMARK.md) · [BENCHMARK.zh-CN.md](./BENCHMARK.zh-CN.md) · [benchmark/](./benchmark/README.md).
+- **Assessment protocol (non-normative):** benchmark capability screening is separated from mandatory operational evidence and independent verification. The four anchors and gates of v1.0 are unchanged.
 
 ## Use and cite
 

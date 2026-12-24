@@ -1,0 +1,254 @@
+{
+  "snapshot_date": "2026-12-24",
+  "n_benchmarks": 20,
+  "n_criteria": 7,
+  "criterion_max_total": 14,
+  "anchor_stats": {
+    "1%": {
+      "n": 4,
+      "mean_total": 2.5,
+      "criteria_means": {
+        "deliverable": 0.0,
+        "tooling": 0.0,
+        "horizon": 0.0,
+        "economic": 0.0,
+        "human_baseline": 0.5,
+        "reproducibility": 2.0,
+        "governance": 0.0
+      },
+      "benchmarks": [
+        "mmlu_pro",
+        "gpqa_diamond",
+        "ifeval",
+        "hle"
+      ]
+    },
+    "50%": {
+      "n": 9,
+      "mean_total": 8.777777777777779,
+      "criteria_means": {
+        "deliverable": 1.7777777777777777,
+        "tooling": 1.7777777777777777,
+        "horizon": 1.4444444444444444,
+        "economic": 0.8888888888888888,
+        "human_baseline": 0.8888888888888888,
+        "reproducibility": 1.8888888888888888,
+        "governance": 0.1111111111111111
+      },
+      "benchmarks": [
+        "gdpval",
+        "tau2_bench",
+        "tau3_banking",
+        "bfcl_v4",
+        "swe_bench_verified",
+        "osworld_2",
+        "gaia",
+        "the_agent_company",
+        "swe_lancer"
+      ]
+    },
+    "80%": {
+      "n": 5,
+      "mean_total": 10.0,
+      "criteria_means": {
+        "deliverable": 2.0,
+        "tooling": 2.0,
+        "horizon": 2.0,
+        "economic": 1.0,
+        "human_baseline": 1.0,
+        "reproducibility": 2.0,
+        "governance": 0.0
+      },
+      "benchmarks": [
+        "paperbench",
+        "mle_bench",
+        "re_bench",
+        "vending_bench_3",
+        "ceo_bench_long"
+      ]
+    },
+    "100%": {
+      "n": 2,
+      "mean_total": 3.5,
+      "criteria_means": {
+        "deliverable": 1.0,
+        "tooling": 0.0,
+        "horizon": 0.5,
+        "economic": 0.5,
+        "human_baseline": 0.0,
+        "reproducibility": 1.5,
+        "governance": 0.0
+      },
+      "benchmarks": [
+        "ceo_bench_allocation",
+        "jevbench"
+      ]
+    }
+  },
+  "gate_coverage": {
+    "1%": {
+      "direct": 0,
+      "partial": 1,
+      "none": 2,
+      "conditions": [
+        {
+          "anchor": "1%",
+          "condition": "At least one person uses AI chat for real, recurring work (not only experiments or demos).",
+          "coverage": "none",
+          "benchmarks": [],
+          "comment": "No capability benchmark measures organizational usage."
+        },
+        {
+          "anchor": "1%",
+          "condition": "AI provides suggestions, drafts or answers; a human reviews and completes the work.",
+          "coverage": "partial",
+          "benchmarks": [
+            "mmlu_pro",
+            "gpqa_diamond",
+            "ifeval",
+            "hle"
+          ],
+          "comment": "Benchmarks test answer quality only; human review and completion are not measured."
+        },
+        {
+          "anchor": "1%",
+          "condition": "Sustained for at least 30 consecutive days.",
+          "coverage": "none",
+          "benchmarks": [],
+          "comment": "No benchmark measures a 30-day usage window."
+        }
+      ]
+    },
+    "50%": {
+      "direct": 0,
+      "partial": 3,
+      "none": 1,
+      "conditions": [
+        {
+          "anchor": "50%",
+          "condition": "AI completes at least 80% of a full-time role's recurring deliverables end to end, including execution.",
+          "coverage": "partial",
+          "benchmarks": [
+            "gdpval",
+            "osworld_2",
+            "swe_bench_verified",
+            "the_agent_company",
+            "swe_lancer",
+            "tau2_bench",
+            "tau3_banking"
+          ],
+          "comment": "Task and deliverable success is measured, but not 80% coverage of a full FTE role's recurring deliverables."
+        },
+        {
+          "anchor": "50%",
+          "condition": "Output is reviewed and accepted by one accountable human reviewer; acceptance is documented.",
+          "coverage": "partial",
+          "benchmarks": [
+            "gdpval",
+            "swe_bench_verified"
+          ],
+          "comment": "Expert grading or automated tests approximate acceptance; no accountable reviewer or acceptance log."
+        },
+        {
+          "anchor": "50%",
+          "condition": "The scope is a genuine full-time-equivalent (FTE) role that would otherwise require an employee.",
+          "coverage": "none",
+          "benchmarks": [],
+          "comment": "Benchmarks use task suites, not genuine FTE role scopes."
+        },
+        {
+          "anchor": "50%",
+          "condition": "The role's workflow is reorganized around AI and sustained for at least 90 consecutive days.",
+          "coverage": "partial",
+          "benchmarks": [
+            "tau2_bench",
+            "tau3_banking"
+          ],
+          "comment": "Pass^k measures repeated-trial reliability, not a 90-day workflow."
+        }
+      ]
+    },
+    "80%": {
+      "direct": 0,
+      "partial": 1,
+      "none": 2,
+      "conditions": [
+        {
+          "anchor": "80%",
+          "condition": "AI performs at least 50% of the end-to-end creation workflow for a new product and plays a material role in go-to-market execution.",
+          "coverage": "partial",
+          "benchmarks": [
+            "paperbench",
+            "mle_bench",
+            "re_bench",
+            "vending_bench_3",
+            "ceo_bench_long"
+          ],
+          "comment": "R&D replication and simulated business operation are measured; real new-product creation and go-to-market are not."
+        },
+        {
+          "anchor": "80%",
+          "condition": "The product is live and has external paying customers or revenue.",
+          "coverage": "none",
+          "benchmarks": [],
+          "comment": "No benchmark verifies external paying customers or real revenue; simulations use fictional money."
+        },
+        {
+          "anchor": "80%",
+          "condition": "A repeatable acquisition channel or market evidence is sustained for at least 90 consecutive days.",
+          "coverage": "none",
+          "benchmarks": [],
+          "comment": "No benchmark measures a repeatable real acquisition channel over 90 days."
+        }
+      ]
+    },
+    "100%": {
+      "direct": 0,
+      "partial": 2,
+      "none": 2,
+      "conditions": [
+        {
+          "anchor": "100%",
+          "condition": "AI holds decision authority for the top operating loop for at least 180 consecutive days: strategy, priorities, budget/capital, and hiring/firing or equivalent people decisions.",
+          "coverage": "partial",
+          "benchmarks": [
+            "ceo_bench_long",
+            "ceo_bench_allocation",
+            "vending_bench_3"
+          ],
+          "comment": "Strategy and budget/capital appear in simulations; people decisions, real authority and 180-day continuity do not."
+        },
+        {
+          "anchor": "100%",
+          "condition": "AI operates under a written, revocable, human-approved charter.",
+          "coverage": "none",
+          "benchmarks": [],
+          "comment": "No benchmark includes a charter or revocation mechanism."
+        },
+        {
+          "anchor": "100%",
+          "condition": "Decisions and outcomes are logged and auditable; business results can be attributed to the period.",
+          "coverage": "partial",
+          "benchmarks": [
+            "ceo_bench_long",
+            "vending_bench_3"
+          ],
+          "comment": "Trajectories and simulated P&L exist, but not real audited decision logs with attributed business results."
+        },
+        {
+          "anchor": "100%",
+          "condition": "A human owner or board keeps legal and fiduciary responsibility and the ability to override.",
+          "coverage": "none",
+          "benchmarks": [],
+          "comment": "No benchmark evaluates legal/fiduciary responsibility or override rights."
+        }
+      ]
+    }
+  },
+  "gate_coverage_totals": {
+    "direct": 0,
+    "partial": 7,
+    "none": 7
+  },
+  "total_gate_conditions": 14
+}
