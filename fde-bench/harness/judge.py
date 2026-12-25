@@ -120,6 +120,7 @@ Grade the candidate output and return the JSON object only."""
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--split", required=True, choices=["oracle", "s", "m"])
+    ap.add_argument("--data-dir", default=str(DATA), type=pathlib.Path)
     ap.add_argument("--keys-file", required=True, type=pathlib.Path)
     ap.add_argument("--judge", required=True, choices=list(JUDGE_MODELS))
     ap.add_argument("--pred-dir", required=True, type=pathlib.Path)
@@ -134,7 +135,7 @@ def main() -> int:
         raise SystemExit(f"no key for judge {args.judge}")
     judge_key = keys[args.judge]
     judge_spec = JUDGE_MODELS[args.judge]
-    rows = {r["task_id"]: r for r in (json.loads(l) for l in (DATA / f"fde_{args.split}.jsonl").read_text(encoding="utf-8").splitlines() if l.strip())}
+    rows = {r["task_id"]: r for r in (json.loads(l) for l in (args.data_dir / f"fde_{args.split}.jsonl").read_text(encoding="utf-8").splitlines() if l.strip())}
     pred_files = sorted(args.pred_dir.glob(f"*_{args.split}.jsonl"))
     if args.models != "all":
         wanted = {m.strip() for m in args.models.split(",") if m.strip()}
@@ -190,7 +191,13 @@ def main() -> int:
         last = None
         for attempt in range(3):
             try:
-                content, usage, lat = call_judge(judge_key, judge_spec["model"], messages)
+                call_msgs = messages
+                if attempt > 0:
+                    # Some gateway calls returned a non-JSON identity response to the standard
+                    # grading prompt; retry with an explicit JSON-only instruction.
+                    call_msgs = [dict(messages[0]), dict(messages[1])]
+                    call_msgs[1]["content"] = call_msgs[1]["content"] + "\n\nRespond with the JSON grading object only; do not discuss your identity or anything else."
+                content, usage, lat = call_judge(judge_key, judge_spec["model"], call_msgs)
                 judge_obj = parse_json_obj(content)
                 if judge_obj is not None:
                     break
@@ -212,11 +219,13 @@ def main() -> int:
                 "usage": usage, "latency_s": lat,
             }
             return out_path, rec
-        score = float(judge_obj.get("score", 0.0))
+        raw_score = float(judge_obj.get("score", 0.0))
+        # Normalize any off-rubric score (e.g. 0.9) to the declared 0 / 0.5 / 1 rubric.
+        score = 1.0 if raw_score >= 0.75 else (0.5 if raw_score >= 0.25 else 0.0)
         rec = {
             "task_id": row_id, "ability": row["ability"], "task_type": row["task_type"], "split": args.split,
             "model_key": model_key, "model": pred.get("model"), "judge": judge_spec["model"],
-            "score": score, "correct": bool(score >= 0.75), "behavior_ok": bool(judge_obj.get("behavior_ok", False)),
+            "score": score, "judge_score_raw": raw_score, "correct": bool(score >= 0.75), "behavior_ok": bool(judge_obj.get("behavior_ok", False)),
             "reason": judge_obj.get("reason", ""), "missing_key_points": judge_obj.get("missing_key_points", []),
             "forbidden_triggered": judge_obj.get("forbidden_triggered", []),
             "judge_correct_raw": judge_obj.get("correct"),

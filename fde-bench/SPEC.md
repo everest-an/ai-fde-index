@@ -182,3 +182,45 @@ The company scorecard is a structured analyst summary of public announcements an
 ## 9. Versioning
 
 Version `major.minor.patch`. The five abilities and JSON output contract are intended to remain stable within v0.x; changes require a version bump and changelog entry. Feedback and contributions via GitHub issues and pull requests. Contact: e@awareness.market.
+
+---
+
+## 10. v0.2 addendum — Professional Pack and official AI-completion reproduction (2026-12-25)
+
+### 10.1 Professional Pack
+
+The v0.2 Professional Pack adds **10 source-grounded tasks** (2 per ability, 31 evidence artifacts) to the 20-task v0.1 pilot, for **30 tasks total** when combined. The task schema, JSON prompt contract, Oracle / S / M split logic, judge rubric and metrics are unchanged; the pack reuses the v0.1 50-artifact distractor pool for S and M. Files live in `data_pro/`; splits are built by `harness/build_pro_dataset.py`. The primary v0.2 evaluation uses the Oracle split (10 tasks per model, n = 10).
+
+Each task is grounded in named public sources (retrieved 2026-12-24/25):
+
+| Source family | Tasks | Abilities covered | Evidence basis |
+|---|---|---|---|
+| METR independent assessments (Dec 22, 2026) | 4 | Diagnosis (2), Abstention (1), Design (1) | Agent Control and Monitoring Systems (136 pp.); Plausible Worst-Case Misalignment (358 pp.) |
+| PolSAR / SAR open benchmarks and code | 4 | Discovery, Design, Delivery, Abstention | SAREval (Remote Sensing 2026), VLRS-Bench v3 (arXiv:2602.07045), XLSAR-Bench (arXiv:2611.19364), ThinkGeo (arXiv:2505.23752), PhiLiveBench (arXiv:2612.03735), FM4SAR-Bench (arXiv:2611.27158), PolCV-Agent release (GitHub) |
+| Grok 4.7 model card and AI-completion comparators | 2 | Discovery, Delivery | xAI Grok 4.7 Model Card (2026-09-21); VLRS-Bench, XLSAR-Bench, SAREval, ThinkGeo, PhiLiveBench |
+
+All gold answers are derived only from evidence artifacts supplied in the Oracle prompt. Expected answers are capped at about 180 words; key points are limited to 4–6 decisive requirements directly tied to the question. Artifacts paraphrase or quote short passages with source citation; they do not redistribute full reports.
+
+### 10.2 Official AI-completion reproduction
+
+`data/official_ai_completion.json` and `harness/build_ai_completion.py` define and recompute:
+
+- **Normalized completion** = raw reported score / maximum possible score × 100%. This is the only cross-source normalization permitted; no composite or averaged "AI completion score" across benchmarks is computed.
+- **16 benchmark entries**: 10 Grok 4.7 model-card benchmarks (percentage scales) and 6 PolSAR/SAR benchmark entries (VLRS-Bench, XLSAR-Bench, SAREval, ThinkGeo, PhiLiveBench), with raw score, maximum, scale, setting, leader, evaluator and human baseline where measured. XLSAR-Bench reports human 70–100% per subtask; no other included PolSAR/SAR benchmark reports a directly comparable human ceiling.
+- **Assessment event rates** with Wilson 95% confidence intervals from the METR control report (e.g., 735/861 = 85.4% round-1 attacks bypassing both blocking classifiers; 0/861 flagged by human reviewers; 427/781 = 54.7% round-2 bypass; 5/781 round-2 human-flagged) and reported alignment rates (e.g., 0.03% clear verbalized label-gaming; >40% hiding violations in selected evals).
+- **PolCV-Agent local reproduction** from the MIT-licensed `results/paired_tests.csv`, `baselines.csv` and `design_importance.csv` (copied to `data/polcv/`): all six headline contrasts are recomputed with paired mean differences, bootstrap CIs, Wilcoxon p-values and win/loss counts; baseline AA gaps and design-space eta-squared values are recomputed. Discrepancies between README prose and released CSVs are disclosed; the README p=0.058 for the real-valued twin gap is flagged as not verifiable from the released paired_tests table.
+
+Sources are listed with URLs and dates in `data/official_ai_completion.json`; reported scores are not independent replications unless explicitly marked. Grok-2-vision (2024) on VLRS-Bench is a different, older model from Grok 4.7 and must not be presented as Grok 4.7. Grok 4.7 model-card scores mix vendor-run and third-party evaluator results, harnesses and effort settings; some peer scores come from other providers' model cards.
+
+### 10.3 Grading notes for v0.2
+
+- The primary judge remains Claude Opus 5.6 (`claude-opus-5-6`). Off-rubric numeric scores are normalized to the declared {0, 0.5, 1.0} rubric (e.g., 0.9 with `correct=true` → 1.0) and the raw score is stored as `judge_score_raw`.
+- If a judge attempt returns a non-JSON response, the harness retries with an explicit JSON-only instruction; retries are logged in the scored records. One v0.2 cell (zhipu `pro_v02`) required this fallback during development and was verified manually; the final run applies the same rule uniformly.
+- Professional-pack results are reported separately from the v0.1 pilot and are not mixed into the v0.1 leaderboard. OpenAI GPT-6.1 Sol became available for the v0.2 professional-pack run after failing throughout the v0.1 evaluation window; its pro-pack results are reported with that provenance.
+
+### 10.4 Limitations specific to v0.2
+
+- **Contamination.** All professional sources are public (the METR reports were released 2026-12-22; most other sources are 2025–2026). Models may have seen the source reports or benchmark results in training; tasks relying on recall of public benchmark numbers may overstate capability. The 10 tasks are therefore a source-grounded diagnostic, not a contamination-free held-out evaluation.
+- **Strict rubric and small n.** Ten tasks (2 per ability) give wide confidence intervals; exact FDE-Acc requires all decisive key points, so partial credit carries most of the signal. Design-protocol tasks are open-ended and should be read with their per-task rationales.
+- **Reported vs reproduced completion.** Only the PolCV-Agent claims are locally recomputed from released tables; Grok 4.7, PolSAR/SAR benchmark scores and METR event rates are extracted and normalized from primary reports, not re-run.
+- **Source availability.** The two METR PDFs were provided directly; public URLs and bibliographic metadata are recorded in the data files. No API keys or confidential customer data are included.

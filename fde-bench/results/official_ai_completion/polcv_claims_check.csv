@@ -1,0 +1,7 @@
+id,claim,dataset,k,other,mean_diff_pp,ci_low_pp,ci_high_pp,wilcoxon_p,n_pairs,wins,ties,losses,expected_mean_diff,expected_p,status
+polcv_k10_tpe,At 10 trials the LLM agent beats TPE,ALL,10,tpe,0.88,0.19,1.62,0.031,40,27,0,13,0.0088,0.031,replicated
+polcv_k30_tpe,By 30 trials TPE catches up (no significant agent advantage),ALL,30,tpe,-0.18,-0.79,0.41,0.889,40,19,0,21,-0.0018,0.889,replicated_nonsignificant
+polcv_27b_vs_9b,The 27B agent beats the 9B agent at 10 trials,ALL,10,polcv_agent__9b,1.3,0.25,2.33,0.0364,30,19,0,11,0.013,0.0364,replicated
+polcv_generic,Polarimetric H/A/alpha summaries do not beat a generic agent,ALL,10,generic_agent,-0.11,-0.56,0.33,0.937,40,18,4,18,-0.0011,0.937,replicated
+polcv_anon,Anonymised class names do not significantly change the agent result,ALL,10,polcv_agent__anon,0.39,-0.3,1.17,0.459,30,13,5,12,0.0039,0.459,replicated
+polcv_blind,Hiding the dataset identity does not significantly change the agent result,ALL,10,polcv_agent__blind,-0.35,-1.04,0.31,0.3,30,10,5,15,-0.0035,0.3,replicated

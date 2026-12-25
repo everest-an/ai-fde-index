@@ -1,0 +1,16 @@
+model,dataset,AA,OA,params,n
+haensch_mlp,flevoland,0.4381,0.4063,3022,10
+haensch_mlp,san_francisco,0.6235,0.7337,2725,10
+haensch_mlp,oberpfaffenhofen,0.7642,0.7957,2659,10
+zhang_cvcnn,flevoland,0.6896,0.6451,9162,10
+zhang_cvcnn,san_francisco,0.8446,0.8937,8577,10
+zhang_cvcnn,oberpfaffenhofen,0.7774,0.8040,8447,10
+default,flevoland,0.8199,0.8252,78510,10
+default,san_francisco,0.8477,0.9112,77349,10
+default,oberpfaffenhofen,0.8850,0.8892,77091,10
+rv_twin,flevoland,0.9041,0.8939,174032,10
+rv_twin,san_francisco,0.9018,0.9456,161831,10
+rv_twin,oberpfaffenhofen,0.8875,0.8851,222139,10
+searched,flevoland,0.9006,0.8923,214642,10
+searched,san_francisco,0.9087,0.9458,207897,10
+searched,oberpfaffenhofen,0.9026,0.9018,221455,10

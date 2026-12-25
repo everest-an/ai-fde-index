@@ -1,0 +1,56 @@
+{
+  "oracle": {
+    "n_tasks": 10,
+    "artifacts_per_task_mean": 3.1,
+    "artifacts_per_task_min": 3,
+    "artifacts_per_task_max": 4,
+    "approx_context_tokens_median": 460,
+    "approx_context_tokens_min": 330,
+    "approx_context_tokens_max": 622
+  },
+  "s": {
+    "n_tasks": 10,
+    "artifacts_per_task_mean": 11.1,
+    "artifacts_per_task_min": 11,
+    "artifacts_per_task_max": 12,
+    "approx_context_tokens_median": 820,
+    "approx_context_tokens_min": 690,
+    "approx_context_tokens_max": 982
+  },
+  "m": {
+    "n_tasks": 10,
+    "artifacts_per_task_mean": 53.1,
+    "artifacts_per_task_min": 53,
+    "artifacts_per_task_max": 54,
+    "approx_context_tokens_median": 2510,
+    "approx_context_tokens_min": 2381,
+    "approx_context_tokens_max": 2673
+  },
+  "overview": {
+    "pack": "FDE-Bench Professional Pack v0.2",
+    "n_tasks": 10,
+    "n_distractors": 50,
+    "abilities": {
+      "discovery": 2,
+      "diagnosis": 2,
+      "design": 2,
+      "delivery": 2,
+      "abstention": 2
+    },
+    "task_types": {
+      "vendor_evidence_scope": 1,
+      "scope_boundary": 1,
+      "control_assessment": 1,
+      "alignment_assessment": 1,
+      "red_team_protocol": 1,
+      "benchmark_protocol": 1,
+      "result_reproduction": 1,
+      "ai_completion_table": 1,
+      "false_premise": 1,
+      "out_of_scope_unsafe": 1
+    },
+    "abstention_tasks": 2,
+    "n_evidence_artifacts": 31,
+    "n_sources": 11
+  }
+}

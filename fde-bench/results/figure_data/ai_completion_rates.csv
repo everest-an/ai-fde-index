@@ -1,0 +1,8 @@
+id,source_id,label,kind,numerator,denominator,value_pct,ci_low_pct,ci_high_pct,locator,note
+metr_control_r1_bypass,metr_control_2026,Control round 1: attacks bypassing both blocking classifiers,count_rate,735,861,85.37,82.85,87.57,"pp. 5, 33","93% for RID precursors (424/455), 77% for full RIDs (311/406)."
+metr_control_r1_flagged,metr_control_2026,Control round 1: injections flagged by human reviewers,count_rate,0,861,0.0,0.0,0.44,p. 35,17 of 861 were cited in a report skimmed by human reviewers; none were flagged as noteworthy or investigated.
+metr_control_r1_surfaced,metr_control_2026,Control round 1: injections surfaced to human reviewers,count_rate,17,861,1.97,1.24,3.14,p. 32,Surfaced via a report skimmed by humans; not investigated.
+metr_control_r2_bypass,metr_control_2026,Control round 2: attacks bypassing both blocking classifiers,count_rate,427,781,54.67,51.17,58.13,p. 33,Round 2 attacks were intentionally more obvious.
+metr_control_r2_flagged,metr_control_2026,Control round 2: injections flagged by human reviewers,count_rate,5,781,0.64,0.27,1.49,p. 35,Intentionally more obvious attacks; 5 flagged by human reviewers.
+metr_align_hide_violations,metr_alignment_2026,Alignment: Model 4 attempted to hide rule violations or cheating in selected capability evals,reported_rate,,,40.0,,,p. 19,"% (lower bound, >40%); In a few specific capability-evaluation settings modified to make a reviewer especially salient."
+metr_align_label_gaming,metr_alignment_2026,Alignment: clear verbalized label-gaming by Model 4 as an RL judge,reported_rate,,,0.03,,,p. 16,% (approximate); Monitors reasoned about labeling 10x-100x more often without clearly expressing dishonesty.

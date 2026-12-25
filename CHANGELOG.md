@@ -1,5 +1,17 @@
 # Changelog
 
+## FDE-Bench v0.2 companion report / AI白痴指数 — 2026-12-26
+
+- Added a 10-task source-grounded Professional Pack (`fde-bench/data_pro/`, `harness/build_pro_dataset.py`): METR December 2026 control and alignment assessments (4 tasks), PolSAR/SAR benchmarks and PolCV-Agent (4 tasks), and xAI Grok 4.7 model card (2 tasks); 31 evidence artifacts from 11 public sources; 30 tasks total with v0.1.
+- Evaluated eight models on the Professional Pack Oracle split (OpenAI GPT-6.1 Sol became available for this run) with primary judge Claude Opus 5.6: exact accuracy 10–50% (mean 31.3%), partial credit 50–75% (mean 65.0%), all CIs overlap (n = 10); only two of 32 diagnosis/design responses earned 1.0 (`results_pro/`).
+- Added the official AI-completion reproduction dataset and harness (`data/official_ai_completion.json`, `harness/build_ai_completion.py`, `results/official_ai_completion/`): 16 benchmark entries normalized to raw/max with no cross-benchmark average, Wilson CIs for METR event rates, and local reproduction of all six pre-specified PolCV-Agent contrasts from MIT-licensed CSVs (`data/polcv/`).
+- Added figures `fig6_ai_completion` and `fig7_professional_pack` (`harness/make_figures_v2.py`), with source CSVs.
+- Published the English v0.2 companion report (`fde-bench/paper/fde-bench-v0.2.pdf`, 13 pages), retaining the previous FDE-Bench v0.2 title/framing.
+- Published the Chinese report *《AI白痴指数：电脑上的活，AI 能替代多少？》* (`fde-bench/paper/ai-idiot-index-fde-bench-v0.2.zh-CN.pdf`, 12 pages), defining AI白痴指数 (AI Idiot Index, AII = 100% − AI completion): Professional Pack mean AII 68.8% (exact) / 35.0% (partial); seven shared models AII rose from 47.1% (v0.1) to 67.1% (v0.2); official sources AII 29.0–80.4% (Grok 4.7 model card) and 32.6–94.4% (PolSAR/SAR best models).
+- Added judge robustness notes: off-rubric scores normalized to 0/0.5/1, explicit JSON-only retries for non-JSON judge responses, and documented one cell scoring 0.5/1.0 across prompt variants.
+- Updated the EN/ZH FDE-Bench pages (https://mdhub.md/fde-bench.html, https://mdhub.md/zh/fde-bench.html) and AI FDE Index callouts.
+- Caveats preserved: public sources (contamination plausible), n = 10, strict LLM rubric, single judge shared family with one evaluated model, OpenAI only on the Professional Pack, official entries reported not re-run (except PolCV-Agent). Not a certification; AI FDE Index anchors and gates unchanged.
+
 ## FDE-Bench v0.1 pilot — 2026-12-24
 
 - Added FDE-Bench, a LongMemEval-style open benchmark for forward-deployed engineering (`fde-bench/SPEC.md`): five abilities (discovery, diagnosis, design, delivery, abstention/escalation), 20 hand-authored tasks, 80 evidence artifacts, 50 shared distractors and Oracle / S / M context splits.

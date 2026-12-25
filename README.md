@@ -11,7 +11,8 @@ The AI FDE Index is a 0–100% open standard for measuring AI deployment depth �
 **Web page:** https://mdhub.md/ai-fde-index.html · **中文:** https://mdhub.md/zh/ai-fde-index.html  
 **Spec:** [English](./SPEC.md) · [中文](./SPEC.zh-CN.md) · [rubric.json](./rubric.json)  
 **Benchmark report v1.0:** [Paper PDF](./paper/ai-fde-index-benchmark.pdf) · [English summary](./BENCHMARK.md) · [中文摘要](./BENCHMARK.zh-CN.md) · [audit data](./benchmark/data/benchmarks.json)  
-**FDE-Bench v0.1 (pilot capability benchmark):** [Paper PDF](./fde-bench/paper/fde-bench.pdf) · [spec](./fde-bench/SPEC.md) · [dataset](./fde-bench/data) · [results](./fde-bench/results/leaderboard.csv) · [web page](https://mdhub.md/fde-bench.html)
+**FDE-Bench v0.2 (PDF):** [English report](./fde-bench/paper/fde-bench-v0.2.pdf) · [中文报告《AI白痴指数》](./fde-bench/paper/ai-idiot-index-fde-bench-v0.2.zh-CN.pdf) · [spec](./fde-bench/SPEC.md) · [dataset](./fde-bench/data_pro) · [results](./fde-bench/results_pro/leaderboard.csv) · [web page](https://mdhub.md/fde-bench.html) · [中文页](https://mdhub.md/zh/fde-bench.html)  
+**FDE-Bench v0.1 (pilot):** [Paper PDF](./fde-bench/paper/fde-bench.pdf) · [dataset](./fde-bench/data) · [results](./fde-bench/results/leaderboard.csv)
 
 > **Status:** v1.0 is a public draft published by [MDHUB](https://mdhub.md) for public comment. It is not a certification; no company is certified under this standard at publication.
 
@@ -47,6 +48,15 @@ The companion report, *Measuring Enterprise AI Deployment Depth: A Benchmark Aud
 - **Hands-on case study:** JevBench Public 231 with Levanto Sage — 200/231 = 86.58% (Wilson 95% CI 81.6–90.4%), Brier 0.1624, ECE 0.0638, 231/231 strict schema valid, p50 1.18 s, $0.0152 total cost.
 - **Deliverables:** [paper PDF](./paper/ai-fde-index-benchmark.pdf) · [paper source](./paper/ai-fde-index-benchmark.typ) · [BENCHMARK.md](./BENCHMARK.md) · [BENCHMARK.zh-CN.md](./BENCHMARK.zh-CN.md) · [benchmark/](./benchmark/README.md).
 - **Assessment protocol (non-normative):** benchmark capability screening is separated from mandatory operational evidence and independent verification. The four anchors and gates of v1.0 are unchanged.
+
+## FDE-Bench v0.2 (2026-12-26)
+
+- **Professional Pack:** 10 new source-grounded tasks (2 per ability, 31 evidence artifacts) from METR's December 2026 Anthropic control and alignment assessments, PolSAR/SAR benchmarks and PolCV-Agent, and xAI's Grok 4.7 model card; 30 tasks total with v0.1. Eight models on Oracle (including OpenAI GPT-6.1 Sol, available for this run): exact accuracy 10–50% (mean 31.3%), partial credit 50–75% (mean 65.0%); all CIs overlap (n = 10). Seven models in both versions: mean exact accuracy 52.9% → 32.9%.
+- **Official AI-completion audit:** 16 entries normalized to each benchmark's own maximum (no cross-benchmark average): Grok 4.7 model-card benchmarks 19.6–71.0%; PolSAR/SAR best-model entries 5.6–67.5%; XLSAR-Bench 67.45% versus human experts 70–100%; ThinkGeo SAR final answer 5.56% despite 77.87% tool accuracy.
+- **Local reproduction:** all six PolCV-Agent contrasts replicated from released CSVs (10 trials vs TPE +0.88 pp, p = 0.031; 27B vs 9B +1.30 pp, p = 0.036; 30 trials vs TPE −0.18 pp, p = 0.889); METR control round 1: 85.4% bypass of blocking classifiers, 0/861 human-review flags.
+- **Chinese edition — AI白痴指数:** 中文报告把完成度的补数定义为 AI白痴指数（AII = 100% − AI 完成度）：8 模型专业包均值 AII 68.8%（严格）/ 35.0%（部分）；7 个共有模型 AII 从 47.1% 升至 67.1%；官方来源 AII 范围 29.0–80.4%（Grok 4.7 模型卡）与 32.6–94.4%（PolSAR/SAR 最佳模型）。
+- **Caveats:** public sources (contamination plausible), n = 10, strict LLM-judged rubric, one judge shares a model family with one evaluated model, OpenAI only on the Professional Pack, official completion entries reported not re-run (except PolCV-Agent). The English report retains the previous FDE-Bench v0.2 title/framing; AI白痴指数 is used in the Chinese edition.
+- **Deliverables:** [English report PDF](./fde-bench/paper/fde-bench-v0.2.pdf) · [中文报告 PDF](./fde-bench/paper/ai-idiot-index-fde-bench-v0.2.zh-CN.pdf) · [FDE-Bench README](./fde-bench/README.md).
 
 ## FDE-Bench v0.1 (2026-12-24)
 
